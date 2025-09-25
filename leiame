@@ -1,0 +1,13 @@
+Projeto: Code Group
+Descrição: Avaliação usando linguagem SQL
+Nome: Newton Silva
+Data/Versão: 25/09/2025 V1.0
+
+Objetivo construção de consultas:
+
+1- Listar todos os Clientes que não realizaram uma compra;
+2- Listar os produtos que não foram comprados
+3- Listar os Produtos sem Estoque;
+4- Agrupar a quantidade de vendas que uma determinada Marca por Loja.
+5- Listar os Funcionários que não estão relacionados a um Pedido.
+6- Leia-me do Repositório
